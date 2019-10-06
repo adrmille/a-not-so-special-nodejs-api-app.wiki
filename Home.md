@@ -1,0 +1,3 @@
+Welcome to the a-not-so-special-nodejs-api-app wiki!
+
+Nothing special to see here for now...
